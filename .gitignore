@@ -8,3 +8,4 @@ test_env/
 test_*.db
 test_*.txt
 .venv/
+venv/
